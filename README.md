@@ -1,27 +1,23 @@
-<h1 align="center">JoshRob</h1>
-<p align="center"><b>Homelab Enthusiast | Systems Tinkerer | Security & Automation Explorer</b></p>
+# JoshRob
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&lines=Curious+by+nature%2C+tinkerer+by+choice;Building+%26+learning+with+Homelab+%26+Linux;Securing+infra+with+CrowdSec+%26+Pangolin;Never+bored%2C+always+learning+something+new" alt="Typing SVG" />
-</p>
+Systems and tooling developer. I build and maintain TypeScript and Python tooling for LLM clients, parse undocumented binary formats, and run a Linux homelab. Claims in my projects are measured, not assumed.
 
-<p align="center">
-  <a href="mailto:JoshRob297@users.noreply.github.com"><img src="https://img.shields.io/badge/Contact-GitHub%20No--Reply-181717?style=flat-square&logo=github&logoColor=white" alt="Contact" /></a>
-</p>
+## Projects
 
----
+| Repository | What it is |
+|---|---|
+| [opencode-antigravity-auth](https://github.com/JoshRob297/opencode-antigravity-auth) | Google Antigravity OAuth plugin for OpenCode: multi-account pool, entitlement-aware rotation, dual-window quota. MIT, CI, 1,270+ tests. |
+| [rpf9-research](https://github.com/JoshRob297/rpf9-research) | Reverse engineering of the RPF9 container used by GTA VI (Xbox Series): header, table of contents, name table, reproducible tooling. |
+| [opencode-commandcode](https://github.com/JoshRob297/opencode-commandcode) | OpenCode plugin for Command Code: dynamic model discovery, stability hooks, quota telemetry. |
+| [php2shell-research](https://github.com/JoshRob297/php2shell-research) | Technical verification of CVE-2026-109618 and CVE-2026-109619: ASLR boundaries, memory defaults, reproducible checks. |
+| [moto-firmware-downloader](https://github.com/JoshRob297/moto-firmware-downloader) | CLI to fetch Motorola factory firmware and fastboot rescue tools on devices I own. |
+| [halo-ce-server](https://github.com/JoshRob297/halo-ce-server) | Headless Halo: Combat Evolved dedicated server for OpenCE: Docker, systemd, bare metal. |
 
-<p><b>About Me</b></p>
+## Focus
 
-Just someone who is curious by nature and **never gets bored of learning something new**. I enjoy tinkering with self-hosted infrastructure, securing local networks, automating daily repetitive tasks, experimenting with LLM/Agentic workflows, and troubleshooting systems across software and networking.
+- **LLM / CLI tooling:** provider plugins, OAuth, quota accounting, streaming protocol translation.
+- **Binary format reverse engineering:** containers, tables of contents, name resolution; evidence over assumptions.
+- **Linux infrastructure:** Proxmox/LXC, network isolation, VPN egress, automation bots.
+- **Android and firmware research:** bootloader unlock and firmware workflows, strictly on hardware I own.
 
-- **Background & Field Work:** Practical experience in IT field support, on-site infrastructure maintenance, retail POS/peripheral systems, enterprise rollouts, and connectivity/fiber-optic deployments.
-- **Currently exploring:** Security & defense setups (CrowdSec, Pangolin tunneling, VPN isolation), Workflow automation (Bots, Webhooks, WhatsApp/Telegram integrations), Agentic LLMs (OpenCode, Antigravity CLI), and self-hosted LXC/Docker environments.
-- **Hands-on interest:** Homelab virtualization & security (Proxmox VE, network isolation), Linux SysAdmin, and Android modding / power user tuning.
-- **Philosophy:** Pragmatic problem solving, keeping things modular and secure, and learning through doing.
-
----
-
-<p align="center">
-  <sub><i>"Never stop experimenting."</i></sub>
-</p>
+Most of my work is in private repositories; the projects above are the maintained public subset. Write-ups and measurements live in each repository's `docs/`.
